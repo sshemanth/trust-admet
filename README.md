@@ -248,7 +248,7 @@ cd trust-admet
 To simplify installation and enable immediate testing, the pretrained model outputs and benchmark artifacts are provided as a public Google Drive archive.
 
 > **Download:**  
-> **[Google Drive](https://drive.google.com/file/d/1e5tokpfsxJapZP7OstmcJ8CimUypVqdr/view?usp=sharing)**
+> **[Google Drive](https://drive.google.com/drive/folders/1taQZxc3vprj478-YOo_KIB6163EdUzie?usp=sharing)**
 
 Download the `output.zip` archive and extract it into the repository root.
 
