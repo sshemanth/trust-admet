@@ -35,6 +35,9 @@ def get_nearest_similarity(canonical_smiles: str, dataset: str, split: str) -> f
     x_query = dataframe_to_fingerprints(query_df)
     x_train = dataframe_to_fingerprints(train_df)
 
+    x_query = x_query.astype(bool)
+    x_train = x_train.astype(bool)
+
     distances = pairwise_distances(x_query, x_train, metric="jaccard")
     similarity = 1.0 - distances.min()
 
